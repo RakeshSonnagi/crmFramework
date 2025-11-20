@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-20T16:23:29 IST" name="Default suite" finished-at="2025-11-20T16:23:58 IST" duration-ms="28743">
+    <groups>
+    </groups>
+    <test started-at="2025-11-20T16:23:29 IST" name="Default test" finished-at="2025-11-20T16:23:58 IST" duration-ms="28743">
+      <class name="com.comcast.crm.orgtest.CreateOrganizationTest">
+        <test-method is-config="true" signature="Bc()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@206a70ef]" started-at="2025-11-20T16:23:29 IST" name="Bc" finished-at="2025-11-20T16:23:35 IST" duration-ms="5319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Bc -->
+        <test-method is-config="true" signature="Bm()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@206a70ef]" started-at="2025-11-20T16:23:35 IST" name="Bm" finished-at="2025-11-20T16:23:41 IST" duration-ms="6237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Bm -->
+        <test-method signature="createorgTest()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@206a70ef]" started-at="2025-11-20T16:23:41 IST" name="createorgTest" finished-at="2025-11-20T16:23:51 IST" duration-ms="9912" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createorgTest -->
+        <test-method is-config="true" signature="Am()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@206a70ef]" started-at="2025-11-20T16:23:51 IST" name="Am" finished-at="2025-11-20T16:23:56 IST" duration-ms="4885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Am -->
+        <test-method is-config="true" signature="Ac()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@206a70ef]" started-at="2025-11-20T16:23:56 IST" name="Ac" finished-at="2025-11-20T16:23:58 IST" duration-ms="2329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Ac -->
+      </class> <!-- com.comcast.crm.orgtest.CreateOrganizationTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
